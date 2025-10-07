@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hobby-Jasper Jhon Segura</title>
+    <img src="assets/mylogo.png" alt="mylogo" class="logo">
+    <p></p>
+    <h1 style="text-align: center; font-size: 32 px; color: #ec1839; margin-top: -160px;">My account</h1>
+
+</head>
+<style>
+    .card_container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 100%;
+    }
+
+    .gamelist_section {
+        padding: 50% 20%;
+    }
+
+    .gamelist_section h2 {
+        text-align: center;
+        font-size: 32px;
+        color: #ec1839;
+        margin-bottom: 30px;
+    }
+
+    .game-card {
+        background-color: #ddd;
+        border: 1px solid #0c0a0a;
+        border-radius: 8px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+        margin-bottom: 20px;
+        transition: transform 0.3s ease;
+    }
+
+    .game-card:hover {
+        transform: scale(1.05);
+    }
+
+    .gamelist-card img {
+        width: 990px;
+        height: 1000px;
+        object-fit: cover;
+
+    }
+
+    .game-card-body {
+        padding: 4px;
+        text-align: center;
+    }
+
+    .game-card-body h3 {
+        margin: 0 0 10px;
+        font-size: 20px;
+        color: #333;
+    }
+
+    .game-card-body p {
+        font-size: 16px;
+        color: #666;
+    }
+
+    @media (min-width: 768px) {
+        .game-row {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .game-card {
+            flex: 1 1 calc(33.333% - 20px);
+        }
+    }
+</style>
+
+<body style="background-color: #333;">
+    <a href="hobbies.html">
+        <button
+            style=" border-radius: 10px; font-size: 20px; background-color: rgb(255, 255, 255); width: 200px; margin-left: 30px; margin-top: 10px; ">BACK</button>
+    </a>
+    <p></p>
+
+    <section class="gamelis-section">
+        <div class="container">
+            <div class="game-row">
+                <div class="game-card">
+                    <img src="assets/cod.jpg" alt=" amime" style="width:480px; height: 600px;">
+                    <div class="game-card-body">
+                        <h3>Call of Duty</h3>
+                        <p>keffy_sensie</p>
+
+                    </div>
+                </div>
+                <div class="game-card">
+                    <img src="assets/mobilelegend.jpg" alt="Gaming" style="width:480px; height: 600px;">
+                    <div class="game-card-body">
+                        <h3>Mobile Legend</h3>
+                        <p>jjs corner</p>
+
+                    </div>
+                </div>
+                <div class="game-card">
+                    <img src="assets/bs.jpg" alt="Gaming" style="width:480px; height: 600px;">
+                    <div class="game-card-body">
+                        <h3>Blood Strile</h3>
+                        <p>[NSC]8pesos</p>
+
+                    </div>
+                </div>
+            </div>
+    </section>
+
+</body>
+
+</html>
